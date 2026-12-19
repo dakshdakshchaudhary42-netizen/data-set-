@@ -1,0 +1,6 @@
+{
+  "name": "MoneyStory – Personal Finance Coach",
+  "description": "Turn student personal finance Excel and CSV datasets into interactive KPIs, visual spending breakdowns, personalized money stories, actionable saving tips, and downloadable summary cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
